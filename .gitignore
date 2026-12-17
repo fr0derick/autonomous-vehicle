@@ -1,0 +1,25 @@
+# STM32CubeIDE build outputs
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.o
+*.d
+*.map
+*.list
+*.su
+*.cyclo
+
+# IDE workspace and machine-specific metadata
+.metadata/
+.settings/
+*.launch
+*.mxproject
+
+# Optional local secrets file
+wifi_secrets.h
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
